@@ -12,7 +12,7 @@ An astronaut waits at the end of a frozen pier. Hold still. They'll take the nex
 
 **Phone** · Choose **Play in one window** and drag the ship.
 
-[Still](media/still.jpg "View the still frame") · [MP4 with sound ↓](https://raw.githubusercontent.com/robertbradley-oss/out-of-bounds/main/media/crossing.mp4 "Download the recording (8.1 MB)") · [Controls](PLAY.md)
+[Still](media/still.jpg) · [MP4 with sound ↓](https://raw.githubusercontent.com/robertbradley-oss/out-of-bounds/main/media/crossing.mp4 "Download the recording (8.1 MB)") · [Controls](PLAY.md)
 
 ## Anatomy of a single step
 
