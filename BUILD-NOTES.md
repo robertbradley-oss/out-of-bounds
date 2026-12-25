@@ -2,7 +2,7 @@
 
 [Play Out of Bounds here!](https://robertbradley-oss.github.io/out-of-bounds/)
 
-Pause on the step in the [opening recording](media/crossing.mp4). There's a boot on each side. Now pull the window away. Where should the astronaut land?
+[Download the opening recording (MP4, 8.1 MB)](https://raw.githubusercontent.com/robertbradley-oss/out-of-bounds/main/media/crossing.mp4) and pause on the step. There's a boot on each side. Now pull the window away. Where should the astronaut land?
 
 **One sixtieth of a second changes the answer.**
 
