@@ -1,0 +1,25 @@
+{
+  "name": "out-of-bounds",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "tsc --noEmit",
+    "build": "npm run check && vite build",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "test:browser": "node --experimental-strip-types tests/browser.mjs",
+    "play": "node scripts/play.mjs",
+    "test:native": "node --experimental-strip-types tests/reliability.mjs",
+    "format": "prettier --write src tests scripts index.html vite.config.js",
+    "verify": "npm run build && npm test && npm run test:browser"
+  },
+  "devDependencies": {
+    "@fontsource/manrope": "5.2.8",
+    "playwright": "1.64.1",
+    "prettier": "3.7.4",
+    "typescript": "5.9.3",
+    "vite": "8.4.6"
+  }
+}
